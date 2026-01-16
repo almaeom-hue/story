@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>문학 탐구: 노찬성과 에반</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>노찬성과 에반</h1>
+            <p class="subtitle">구조적 독해와 인물 관계망 분석</p>
+        </header>
+
+        <main>
+            <section id="network-panel" class="glass-panel">
+                <div id="graph-container"></div>
+            </section>
+
+            <aside class="side-panel">
+                <section class="glass-panel chat-panel">
+                    <div id="chat-messages">
+                        <div class="msg bot">안녕? 소설을 읽고 어떤 생각이 들었니? 궁금한 내용을 물어보거나 네 생각을 정리해봐.</div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="user-input" placeholder="질문을 입력하세요...">
+                        <button onclick="sendMessage()">전송</button>
+                    </div>
+                </section>
+
+                <section class="glass-panel reflection-panel">
+                    <h3>✍️ 나의 한 줄 감상</h3>
+                    <textarea id="reflection-input" placeholder="찬성이와 에반의 이야기를 읽고 느낀 점을 남겨주세요."></textarea>
+                    <button onclick="addReflection()">기록하기</button>
+                    <div class="reflection-list" id="reflection-list"></div>
+                </section>
+    </div>
+    </aside>
+    </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
